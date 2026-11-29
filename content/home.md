@@ -1,13 +1,9 @@
 # Convivy
 
-Convivy is a software engineering lab. We make commercial products for small businesses and individuals, in domains we know well. We also make tools for agentic development, including tools that we ourselves use to develop products.
+Convivy is an experimental agentic software engineering lab. We develop software using agentic tools.
 
-Building each one of those things makes us better at building the other.
+We share our agentic toolkit as an open-source project.
 
 ## [Convivy Builder](https://convivybuilder.org)
 
-The agentic development platform we build our products with.
-
-## [Vivy](https://vivy.rentals)
-
-For short-term rental hosts: know your turnovers are happening as planned.
+The open-source agentic toolkit we develop with.
